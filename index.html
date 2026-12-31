@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090713">
+  <title>For Bhavika — A Little Forever</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="grain"></div>
+  <div class="sky-decor" id="skyDecor" aria-hidden="true"><div class="crescent-moon"></div><div class="moon-halo"></div></div>
+  <main>
+    <section class="screen journey-screen active" id="journey">
+      <div class="topline"><span>ANOTHER CHAPTER · JUST US</span><span class="tiny-star">✦</span></div>
+      <div class="journey-copy">
+        <p class="eyebrow">A LITTLE JOURNEY TOGETHER</p>
+        <h1>Every road feels<br><em>better with you.</em></h1>
+        <p class="intro">One year behind us. A thousand beautiful moments waiting ahead.</p>
+      </div>
+      <div class="journey-scene">
+        <div class="moon"></div><div class="gate"><span>2027</span></div>
+        <div class="road"><i></i><i></i><i></i></div>
+        <div class="year-tag old-year">2026</div>
+        <div class="year-tag new-year">A NEW BEGINNING</div>
+        <div class="walking-couple"><span class="figure figure-a"></span><span class="figure figure-b"></span></div>
+        <div class="scene-glow"></div>
+      </div>
+      <p class="journey-quote">“If I get to choose, I’ll choose you in every year.”</p>
+      <button class="main-button" id="journeyContinue">Let’s begin <b>↗</b></button>
+      <div class="scroll-note">MADE WITH LOVE · VINAY ♥ BHAVIKA</div>
+    </section>
+
+    <section class="screen welcome-screen" id="welcome">
+      <div class="welcome-decoration">✧ &nbsp; ✦ &nbsp; ✧</div>
+      <p class="eyebrow">A BRAND NEW CHAPTER BEGINS</p>
+      <h2>Happy New Year</h2>
+      <div class="hero-year">2027</div>
+      <div class="script-name">My Cutie, Bhavika</div>
+      <div class="ornament"><span></span> ♥ <span></span></div>
+      <p class="welcome-message">Thank you for making 2026 softer, brighter, and unforgettable. I hope 2027 brings us more laughter, more little adventures, and countless reasons to smile together.</p>
+      <button class="main-button" data-next="memories">Take a little walk with me <b>↗</b></button>
+      <div class="firework fw-a"></div><div class="firework fw-b"></div><div class="firework fw-c"></div>
+    </section>
+
+    <section class="screen memories-screen" id="memories">
+      <p class="eyebrow">LITTLE MOMENTS, BIG FEELINGS</p>
+      <h2>Our <em>beautiful</em> memories</h2>
+      <p class="section-subtitle">Some moments pass. The ones with you stay. ♡</p>
+      <div class="memory-layout">
+        <div class="memory-side-note">A COLLECTION OF<br>MY FAVOURITE<br>US-MOMENTS <span>✧</span></div>
+        <button class="arrow arrow-left" id="prevPhoto" aria-label="Previous photo">‹</button>
+        <figure class="polaroid">
+          <div class="photo-frame"><img id="memoryPhoto" src="photos/photo1.jpg" alt="Our memory"></div>
+          <figcaption id="photoCaption">My favourite memory ♡</figcaption>
+          <span class="tape"></span>
+        </figure>
+        <button class="arrow arrow-right" id="nextPhoto" aria-label="Next photo">›</button>
+        <div class="memory-counter"><span id="photoNumber">01</span> <i></i> 04</div>
+      </div>
+      <div class="dots" id="photoDots"><i class="selected"></i><i></i><i></i><i></i></div>
+      <p class="memory-footnote">I wish I could frame every second with you.</p>
+      <button class="main-button" data-next="envelope">There’s something I wrote for you <b>↗</b></button>
+    </section>
+
+    <section class="screen envelope-screen" id="envelope">
+      <p class="eyebrow">A NOTE FROM MY HEART</p>
+      <h2>For your eyes <em>only.</em></h2>
+      <p class="section-subtitle">A little letter, wrapped in a little love.</p>
+      <button class="envelope" id="openLetter" aria-label="Open love letter">
+        <span class="envelope-back"></span><span class="letter-peek">A letter for you…</span>
+        <span class="envelope-flap"></span><span class="envelope-front"></span>
+        <span class="seal">♥</span>
+      </button>
+      <p class="tap-hint"><span class="pulse-dot"></span> Tap the heart to open</p>
+      <div class="floating-petal petal-one">✧</div><div class="floating-petal petal-two">♡</div>
+    </section>
+
+    <section class="screen letter-screen" id="letter">
+      <p class="eyebrow">A FEW WORDS, A WHOLE LOT OF LOVE</p>
+      <h2>My letter to <em>you.</em></h2>
+      <article class="letter-card">
+        <div class="letter-top"><span>30 · 12 · 2026</span><span>♡</span></div>
+        <div class="letter-sparkle">✧</div>
+        <h3>My Dearest Cutie,</h3>
+        <p>You somehow make even the quietest days feel soft, warm, and magical.</p>
+        <p>Every smile we share is my favorite memory, and stepping into 2027 holding your hand is the best gift I could ever ask for.</p>
+        <p>Thank you for being my safe place, my favorite laugh, and my sweetest dream come true.</p>
+        <p>Whatever this new year brings, I want us to keep choosing each other, understanding each other, and making even ordinary days feel special.</p>
+        <div class="letter-sign"><span>With all my love,</span><strong>Vinay <b>♥</b></strong></div>
+      </article>
+      <button class="main-button" data-next="final">One last little surprise <b>✦</b></button>
+    </section>
+
+    <section class="screen final-screen" id="final">
+      <p class="eyebrow">AND MY WISH FOR EVERY YEAR…</p>
+      <div class="heart-stage">
+        <div class="heart-aura"></div><div class="heart-real"><span>♥</span></div>
+        <div class="heart-orbit orbit-one"></div><div class="heart-orbit orbit-two"></div>
+        <div class="heart-spark spark-one">✦</div><div class="heart-spark spark-two">✧</div><div class="heart-spark spark-three">✦</div>
+      </div>
+      <p class="final-line">In every lifetime, in every version of tomorrow…</p>
+      <h2>I’d still find <em>you.</em></h2>
+      <div class="final-names">Vinay <span>♥</span> Bhavika</div>
+      <p class="final-wish">Here’s to us, and to a love that keeps growing. Happy 2027, my favourite person. ❤️</p>
+      <button class="main-button replay" id="replay">Relive our little story <b>↻</b></button>
+      <div class="final-footer">FOREVER A LITTLE MORE IN LOVE · 2027</div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
